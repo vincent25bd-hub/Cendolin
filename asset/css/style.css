@@ -559,7 +559,8 @@ img {
 .catalog-img-frame img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center;
 }
 
 .catalog-img-frame img.img-cover {
