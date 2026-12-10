@@ -1,7 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-  // =========================================
   // 1. MENU HAMBURGER MOBILE
-  // =========================================
   const navToggle = document.getElementById("navToggle");
   const mainNav = document.getElementById("mainNav");
 
@@ -11,9 +9,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // =========================================
   // 2. HERO SLIDER OTOMATIS (HALAMAN HOME)
-  // =========================================
   const slides = document.querySelectorAll(".hero-slide");
   const dots = document.querySelectorAll(".slider-dots .dot");
 
@@ -56,9 +52,7 @@ document.addEventListener("DOMContentLoaded", () => {
     startAutoSlide();
   }
 
-  // =========================================
   // 3. PEMESANAN WHATSAPP OTOMATIS
-  // =========================================
   const whatsappNumber = "6285174488584";
 
   // Tombol "Pesan di Sini" pada masing-masing kartu produk
@@ -82,16 +76,6 @@ document.addEventListener("DOMContentLoaded", () => {
       const message = "Halo Cendolin, saya tertarik dan ingin memesan produk Cendolin. Boleh minta info menunya?";
       const waUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
       window.location.href = waUrl;
-    });
-  });
-
-  // Tombol "Pesan di Sini" pada banner CTA bawah
-  const generalOrderButtons = document.querySelectorAll(".wa-general-btn");
-  generalOrderButtons.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const message = "Halo Cendolin, saya tertarik dan ingin memesan produk Cendolin. Boleh minta info menunya?";
-      const waUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
-      window.open(waUrl, "_blank", "noopener,noreferrer");
     });
   });
 });
