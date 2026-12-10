@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cendolin - Segarnya Bikin Nagih | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Beranda Cendolin">
+        <img src="asset/foto/logo.png" alt="Logo Cendolin" class="logo-circle" />
+        <img src="asset/foto/aset7.png" alt="Cendolin" class="logo-wordmark" />
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="produk.html" class="nav-link">Produk</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="page-wrapper home-page">
+    <!-- Dekorasi Background -->
+    <img src="asset/foto/aset6.png" alt="" class="decor-star decor-home-star" aria-hidden="true" />
+    <img src="asset/foto/aset5.png" alt="" class="decor-clover decor-home-clover-right" aria-hidden="true" />
+    <img src="asset/foto/aset5.png" alt="" class="decor-clover decor-home-clover-left" aria-hidden="true" />
+
+    <div class="container content-layer">
+      <!-- HERO SLIDER ("Paling Dicari!") -->
+      <section class="hero-section">
+        <div class="hero-card" id="heroSlider">
+          <!-- Slide 1 -->
+          <div class="hero-slide active">
+            <div class="hero-text">
+              <h1>Paling Dicari!</h1>
+              <p>“Nikmati cendol segar dengan rasa manis yang bikin nagih!”</p>
+              <a href="produk.html" class="btn-primary-green">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                <span>Lihat Produk</span>
+              </a>
+            </div>
+            <div class="hero-image-box">
+              <img src="asset/foto/produk1.png" alt="Cendol Sagu Cup" />
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="hero-slide">
+            <div class="hero-text">
+              <h1>Menu Favorit!</h1>
+              <p>“Nasi & Lontong Pecel dengan bumbu kacang khas yang gurih dan legit!”</p>
+              <a href="produk.html" class="btn-primary-green">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                <span>Lihat Produk</span>
+              </a>
+            </div>
+            <div class="hero-image-box">
+              <img src="asset/foto/produk6.png" alt="Nasi/Lontong Pecel" />
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="hero-slide">
+            <div class="hero-text">
+              <h1>Praktis & Segar!</h1>
+              <p>“Cendol Sagu Botol siap menemani harimu kapan saja dan di mana saja!”</p>
+              <a href="produk.html" class="btn-primary-green">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                <span>Lihat Produk</span>
+              </a>
+            </div>
+            <div class="hero-image-box">
+              <img src="asset/foto/produk3.png" alt="Cendol Sagu Botol" />
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Titik Indikator Slider -->
+        <div class="slider-dots" id="sliderDots" aria-label="Navigasi Slide">
+          <button class="dot active" data-slide="0" aria-label="Slide 1"></button>
+          <button class="dot" data-slide="1" aria-label="Slide 2"></button>
+          <button class="dot" data-slide="2" aria-label="Slide 3"></button>
+        </div>
+      </section>
+
+      <!-- BADGE KEUNGGULAN -->
+      <section class="trust-badge-wrapper">
+        <div class="trust-badge">
+          <div class="trust-item">
+            <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+              <line x1="12" y1="22.08" x2="12" y2="12"></line>
+            </svg>
+            <div>
+              <h3>Produk Berkualitas</h3>
+              <p>Dipilih dari brand terbaik</p>
+            </div>
+          </div>
+
+          <div class="trust-divider"></div>
+
+          <div class="trust-item">
+            <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="#1e1e1e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="2" x2="12" y2="22"></line>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line>
+              <line x1="19.07" y1="4.93" x2="4.93" y2="19.07"></line>
+              <polyline points="9 4 12 7 15 4"></polyline>
+              <polyline points="9 20 12 17 15 20"></polyline>
+              <polyline points="4 9 7 12 4 15"></polyline>
+              <polyline points="20 9 17 12 20 15"></polyline>
+            </svg>
+            <div>
+              <h3>Aman &amp; Higienis</h3>
+              <p>Proses penyimpanan beku</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUK FAVORIT -->
+      <section class="favorite-section">
+        <div class="section-heading">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="#67A31D" aria-hidden="true">
+            <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path>
+          </svg>
+          <h2>Produk Favorit</h2>
+        </div>
+
+        <div class="favorite-grid">
+          <!-- Card 1 -->
+          <article class="fav-card">
+            <h3>Cendol Sagu Cup</h3>
+            <div class="fav-img-wrap">
+              <img src="asset/foto/produk1.png" alt="Cendol Sagu Cup" />
+            </div>
+            <p class="fav-desc">Cendol sagu kenyal, santan gurih &amp; manis legit gula aren asli.</p>
+            <button class="btn-order-pill wa-order-btn" data-product="Cendol Sagu Cup" data-price="IDR 8.000">
+              <img src="asset/foto/aset5.png" alt="" class="btn-leaf-icon" aria-hidden="true" />
+              <span>Pesan di Sini</span>
+            </button>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="fav-card">
+            <h3>Nasi/Lontong Pecel</h3>
+            <div class="fav-img-wrap">
+              <img src="asset/foto/produk6.png" alt="Nasi/Lontong Pecel" />
+            </div>
+            <p class="fav-desc">Sayuran segar dengan bumbu kacang khas yang gurih &amp; legit</p>
+            <button class="btn-order-pill wa-order-btn" data-product="Nasi/Lontong Pecel" data-price="IDR 13.000">
+              <img src="asset/foto/aset5.png" alt="" class="btn-leaf-icon" aria-hidden="true" />
+              <span>Pesan di Sini</span>
+            </button>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="fav-card">
+            <h3>Cendol Sagu Botol</h3>
+            <div class="fav-img-wrap">
+              <img src="asset/foto/produk3.png" alt="Cendol Sagu Botol" />
+            </div>
+            <p class="fav-desc">Cendol sagu kenyal, santan gurih &amp; manis legit gula aren asli.</p>
+            <button class="btn-order-pill wa-order-btn" data-product="Cendol Sagu Botol" data-price="IDR 8.000">
+              <img src="asset/foto/aset5.png" alt="" class="btn-leaf-icon" aria-hidden="true" />
+              <span>Pesan di Sini</span>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <!-- CTA BANNER BAWAH -->
+      <section class="cta-banner">
+        <div class="cta-left">
+          <svg class="cta-cart-icon" viewBox="0 0 24 24" fill="none" stroke="#67A31D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1.5" fill="#67A31D"></circle>
+            <circle cx="20" cy="21" r="1.5" fill="#67A31D"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <div>
+            <h3>Temukan produk favoritmu sekarang !</h3>
+            <p>Produk berkualitas , Harga bersahabat, Pesanan mudah melalui WhatsApp</p>
+          </div>
+        </div>
+        <button class="btn-cta-pill wa-general-btn">Pesan di Sini</button>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="asset/foto/logo.png" alt="Logo Cendolin" class="footer-logo" />
+        <div>
+          <p class="footer-title">Cetri.id</p>
+          <p class="footer-subtitle">cendol tiga putri</p>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <a href="https://wa.me/6285174488584" target="_blank" rel="noopener noreferrer" class="footer-item">
+        <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+        </svg>
+        <div>
+          <span class="footer-label">WhatsApp</span>
+          <strong class="footer-value">0851-7448-8584</strong>
+        </div>
+      </a>
+
+      <div class="footer-divider"></div>
+
+      <a href="https://instagram.com/cendolin.pku" target="_blank" rel="noopener noreferrer" class="footer-item">
+        <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+        <div>
+          <span class="footer-label">Instagram</span>
+          <strong class="footer-value">@cendolin.pku</strong>
+        </div>
+      </a>
+
+      <div class="footer-divider"></div>
+
+      <a href="contact.html" class="footer-item">
+        <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        <div>
+          <strong class="footer-value footer-location">Stadion<br />Rumbai,<br />Pekanbaru</strong>
+        </div>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
