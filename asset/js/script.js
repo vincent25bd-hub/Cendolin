@@ -71,7 +71,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const message = `Halo Cendolin, saya mau pesan *${productName}*${priceInfo}. Apakah masih tersedia?`;
       const waUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
-      window.open(waUrl, "_blank", "noopener,noreferrer");
+      window.location.href = waUrl;
+    });
+  });
+
+  // Tombol "Pesan di Sini" pada banner CTA bawah
+  const generalOrderButtons = document.querySelectorAll(".wa-general-btn");
+  generalOrderButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const message = "Halo Cendolin, saya tertarik dan ingin memesan produk Cendolin. Boleh minta info menunya?";
+      const waUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+      window.location.href = waUrl;
     });
   });
 
