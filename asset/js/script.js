@@ -1,3 +1,32 @@
+
+ // 3. PEMESANAN WHATSAPP OTOMATIS
+  const whatsappNumber ="6285174488584";
+
+  // Tombol "Pesan di Sini" pada masing-masing kartu produk
+  const productOrderButtons = document.querySelectorAll(".wa-order-btn");
+  productOrderButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const productName = btn.getAttribute("data-product") || "Produk Cendolin";
+      const productPrice = btn.getAttribute("data-price") || "";
+      const priceInfo = productPrice ? ` (${productPrice})` : "";
+
+      const message = `Halo Cendolin, saya mau pesan *${productName}*${priceInfo}. Apakah masih tersedia?`;
+      const waUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+      window.location.href = waUrl;
+    });
+  });
+
+  // Tombol "Pesan di Sini" pada banner CTA bawah
+  const generalOrderButtons = document.querySelectorAll(".wa-general-btn");
+  generalOrderButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const message = "Halo Cendolin, saya tertarik dan ingin memesan produk Cendolin. Boleh minta info menunya?";
+      const waUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+      window.location.href = waUrl;
+    });
+  });
+});
+
 document.addEventListener("DOMContentLoaded", () => {
   // 1. MENU HAMBURGER MOBILE
   const navToggle = document.getElementById("navToggle");
@@ -52,30 +81,4 @@ document.addEventListener("DOMContentLoaded", () => {
     startAutoSlide();
   }
 
-  // 3. PEMESANAN WHATSAPP OTOMATIS
-  const whatsappNumber ="6285174488584";
-
-  // Tombol "Pesan di Sini" pada masing-masing kartu produk
-  const productOrderButtons = document.querySelectorAll(".wa-order-btn");
-  productOrderButtons.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const productName = btn.getAttribute("data-product") || "Produk Cendolin";
-      const productPrice = btn.getAttribute("data-price") || "";
-      const priceInfo = productPrice ? ` (${productPrice})` : "";
-
-      const message = `Halo Cendolin, saya mau pesan *${productName}*${priceInfo}. Apakah masih tersedia?`;
-      const waUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
-      window.location.href = waUrl;
-    });
-  });
-
-  // Tombol "Pesan di Sini" pada banner CTA bawah
-  const generalOrderButtons = document.querySelectorAll(".wa-general-btn");
-  generalOrderButtons.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const message = "Halo Cendolin, saya tertarik dan ingin memesan produk Cendolin. Boleh minta info menunya?";
-      const waUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
-      window.location.href = waUrl;
-    });
-  });
-});
+ 
