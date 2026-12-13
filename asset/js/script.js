@@ -53,7 +53,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // 3. PEMESANAN WHATSAPP OTOMATIS
-  const whatsappNumber ="62851-7448-8584";
+  const whatsappNumber = "6285174488584";
 
   // Tombol "Pesan di Sini" pada masing-masing kartu produk
   const productOrderButtons = document.querySelectorAll(".wa-order-btn");
